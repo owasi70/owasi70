@@ -68,4 +68,4 @@ Games I worked on with the Borofpani team at Softograph, 2025 to 2026.
 
 ## Work with me
 
-Write to **mohammadowasi70@gmail.com**.
+<a href="mailto:mohammadowasi70@gmail.com"><img src="assets/btn-email.svg" height="44" alt="Email me"></a>
