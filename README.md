@@ -58,7 +58,7 @@ Games I worked on with the Borofpani team at Softograph, 2025 to 2026.
 <table>
   <tr>
     <td valign="top" width="50%"><img src="assets/ic-unity.svg" height="34" alt=""> <img src="assets/ic-godotengine.svg" height="34" alt=""><h3>Game development</h3>I've worked in both engines, Unity and Godot: ideation, core game loops and building gameplay, through to ad SDK integration, web builds and Google Play builds.</td>
-    <td valign="top" width="50%"><img src="assets/ic-dotnet.svg" height="34" alt=""> <img src="assets/ic-nestjs.svg" height="34" alt=""> <img src="assets/ic-postgresql.svg" height="34" alt=""><h3>ERP and .NET systems</h3>I built a <a href="https://github.com/owasi70/all-in-one-business-solution">multi-tenant ERP</a> with HR, accounts, inventory and sales modules, and <a href="https://github.com/safkatms/Dealora">Dealora</a>, an online marketplace in ASP.NET MVC and SQL Server.</td>
+    <td valign="top" width="50%"><img src="assets/ic-dotnet.svg" height="34" alt=""> <img src="assets/ic-nestjs.svg" height="34" alt=""> <img src="assets/ic-postgresql.svg" height="34" alt=""><h3>ERP and .NET systems</h3>My team and I built a <a href="https://github.com/owasi70/all-in-one-business-solution">multi-tenant ERP</a> with HR, accounts, inventory and sales modules, and <a href="https://github.com/safkatms/Dealora">Dealora</a>, an online marketplace in ASP.NET MVC and SQL Server.</td>
   </tr>
 </table>
 
